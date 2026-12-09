@@ -37,9 +37,9 @@
         <script src="js/labelgun.min.js"></script>
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
-        <script src="data/ppri_nice_1.js"></script>
+        <script src="data/ZonageinondationPPRitat_1.js"></script>
         <script src="data/tablissementsexpossparquartier_2.js"></script>
-        <script src="data/etab_zone_3.js"></script>
+        <script src="data/tablissementscolescrchesEHPADhpitaux_3.js"></script>
         <script>
         var highlightLayer;
         function highlightFeature(e) {
@@ -151,10 +151,10 @@
         var bounds_group = new L.featureGroup([]);
         function setBounds() {
         }
-        map.createPane('pane_PlanIGN_0');
-        map.getPane('pane_PlanIGN_0').style.zIndex = 400;
-        var layer_PlanIGN_0 = L.tileLayer('https://data.geopf.fr/wmts?REQUEST=GetTile&SERVICE=WMTS&VERSION=1.0.0&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/png&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}', {
-            pane: 'pane_PlanIGN_0',
+        map.createPane('pane_FondPlanIGN_0');
+        map.getPane('pane_FondPlanIGN_0').style.zIndex = 400;
+        var layer_FondPlanIGN_0 = L.tileLayer('https://data.geopf.fr/wmts?REQUEST=GetTile&SERVICE=WMTS&VERSION=1.0.0&STYLE=normal&TILEMATRIXSET=PM&FORMAT=image/png&LAYER=GEOGRAPHICALGRIDSYSTEMS.PLANIGNV2&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}', {
+            pane: 'pane_FondPlanIGN_0',
             opacity: 1.0,
             attribution: '',
             minZoom: 1,
@@ -162,9 +162,9 @@
             minNativeZoom: 0,
             maxNativeZoom: 19
         });
-        layer_PlanIGN_0;
-        map.addLayer(layer_PlanIGN_0);
-        function pop_ppri_nice_1(feature, layer) {
+        layer_FondPlanIGN_0;
+        map.addLayer(layer_FondPlanIGN_0);
+        function pop_ZonageinondationPPRitat_1(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -226,7 +226,7 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        var pattern_ppri_nice_1_0 = new L.StripePattern({
+        var pattern_ZonageinondationPPRitat_1_0 = new L.StripePattern({
             weight: 0.3,
             spaceWeight: 2.0,
             color: '#000000',
@@ -234,12 +234,12 @@
             spaceOpacity: 0,
             angle: 360
         });
-        pattern_ppri_nice_1_0.addTo(map);
-        function style_ppri_nice_1_0(feature) {
+        pattern_ZonageinondationPPRitat_1_0.addTo(map);
+        function style_ZonageinondationPPRitat_1_0(feature) {
             switch(String(feature.properties['ZONE'])) {
                 case 'B':
                     return {
-                pane: 'pane_ppri_nice_1',
+                pane: 'pane_ZonageinondationPPRitat_1',
                 opacity: 1,
                 color: 'rgba(35,35,35,0.5)',
                 dashArray: '',
@@ -254,16 +254,16 @@
                     break;
                 case 'NR':
                     return {
-                pane: 'pane_ppri_nice_1',
+                pane: 'pane_ZonageinondationPPRitat_1',
                 stroke: false,
                 fillOpacity: 1,
-                fillPattern: pattern_ppri_nice_1_0,
+                fillPattern: pattern_ZonageinondationPPRitat_1_0,
                 interactive: true,
             }
                     break;
                 case 'R':
                     return {
-                pane: 'pane_ppri_nice_1',
+                pane: 'pane_ZonageinondationPPRitat_1',
                 opacity: 1,
                 color: 'rgba(35,35,35,0.5)',
                 dashArray: '',
@@ -278,20 +278,20 @@
                     break;
             }
         }
-        map.createPane('pane_ppri_nice_1');
-        map.getPane('pane_ppri_nice_1').style.zIndex = 401;
-        map.getPane('pane_ppri_nice_1').style['mix-blend-mode'] = 'normal';
-        var layer_ppri_nice_1 = new L.geoJson(json_ppri_nice_1, {
+        map.createPane('pane_ZonageinondationPPRitat_1');
+        map.getPane('pane_ZonageinondationPPRitat_1').style.zIndex = 401;
+        map.getPane('pane_ZonageinondationPPRitat_1').style['mix-blend-mode'] = 'normal';
+        var layer_ZonageinondationPPRitat_1 = new L.geoJson(json_ZonageinondationPPRitat_1, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_ppri_nice_1',
-            layerName: 'layer_ppri_nice_1',
-            pane: 'pane_ppri_nice_1',
-            onEachFeature: pop_ppri_nice_1,
-            style: style_ppri_nice_1_0,
+            dataVar: 'json_ZonageinondationPPRitat_1',
+            layerName: 'layer_ZonageinondationPPRitat_1',
+            pane: 'pane_ZonageinondationPPRitat_1',
+            onEachFeature: pop_ZonageinondationPPRitat_1,
+            style: style_ZonageinondationPPRitat_1_0,
         });
-        bounds_group.addLayer(layer_ppri_nice_1);
-        map.addLayer(layer_ppri_nice_1);
+        bounds_group.addLayer(layer_ZonageinondationPPRitat_1);
+        map.addLayer(layer_ZonageinondationPPRitat_1);
         function pop_tablissementsexpossparquartier_2(feature, layer) {
             layer.on({
                 mouseout: function(e) {
@@ -411,7 +411,7 @@
         });
         bounds_group.addLayer(layer_tablissementsexpossparquartier_2);
         map.addLayer(layer_tablissementsexpossparquartier_2);
-        function pop_etab_zone_3(feature, layer) {
+        function pop_tablissementscolescrchesEHPADhpitaux_3(feature, layer) {
             layer.on({
                 mouseout: function(e) {
                     for (var i in e.target._eventParents) {
@@ -446,11 +446,11 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_etab_zone_3_0(feature) {
+        function style_tablissementscolescrchesEHPADhpitaux_3_0(feature) {
             switch(String(feature.properties['zone'])) {
                 case 'B':
                     return {
-                pane: 'pane_etab_zone_3',
+                pane: 'pane_tablissementscolescrchesEHPADhpitaux_3',
                 radius: 8.0,
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
@@ -466,7 +466,7 @@
                     break;
                 case 'Hors zone':
                     return {
-                pane: 'pane_etab_zone_3',
+                pane: 'pane_tablissementscolescrchesEHPADhpitaux_3',
                 radius: 4.0,
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
@@ -482,8 +482,8 @@
                     break;
                 case 'NR':
                     return {
-                pane: 'pane_etab_zone_3',
-                radius: 5.200000000000001,
+                pane: 'pane_tablissementscolescrchesEHPADhpitaux_3',
+                radius: 5.2,
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -498,26 +498,26 @@
                     break;
             }
         }
-        map.createPane('pane_etab_zone_3');
-        map.getPane('pane_etab_zone_3').style.zIndex = 403;
-        map.getPane('pane_etab_zone_3').style['mix-blend-mode'] = 'normal';
-        var layer_etab_zone_3 = new L.geoJson(json_etab_zone_3, {
+        map.createPane('pane_tablissementscolescrchesEHPADhpitaux_3');
+        map.getPane('pane_tablissementscolescrchesEHPADhpitaux_3').style.zIndex = 403;
+        map.getPane('pane_tablissementscolescrchesEHPADhpitaux_3').style['mix-blend-mode'] = 'normal';
+        var layer_tablissementscolescrchesEHPADhpitaux_3 = new L.geoJson(json_tablissementscolescrchesEHPADhpitaux_3, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_etab_zone_3',
-            layerName: 'layer_etab_zone_3',
-            pane: 'pane_etab_zone_3',
-            onEachFeature: pop_etab_zone_3,
+            dataVar: 'json_tablissementscolescrchesEHPADhpitaux_3',
+            layerName: 'layer_tablissementscolescrchesEHPADhpitaux_3',
+            pane: 'pane_tablissementscolescrchesEHPADhpitaux_3',
+            onEachFeature: pop_tablissementscolescrchesEHPADhpitaux_3,
             pointToLayer: function (feature, latlng) {
                 var context = {
                     feature: feature,
                     variables: {}
                 };
-                return L.circleMarker(latlng, style_etab_zone_3_0(feature));
+                return L.circleMarker(latlng, style_tablissementscolescrchesEHPADhpitaux_3_0(feature));
             },
         });
-        bounds_group.addLayer(layer_etab_zone_3);
-        map.addLayer(layer_etab_zone_3);
+        bounds_group.addLayer(layer_tablissementscolescrchesEHPADhpitaux_3);
+        map.addLayer(layer_tablissementscolescrchesEHPADhpitaux_3);
         const url = {"Nominatim OSM": "https://nominatim.openstreetmap.org/search?format=geojson&addressdetails=1&",
         "France BAN": "https://api-adresse.data.gouv.fr/search/?"}
         var photonControl = L.control.photon({
@@ -572,10 +572,10 @@
             }
         });
         var overlaysTree = [
-            {label: 'etab_zone<br /><table><tr><td style="text-align: center;"><img src="legend/etab_zone_3_Établissementenzoneinondablebleue0.png" /></td><td>Établissement en zone inondable (bleue)</td></tr><tr><td style="text-align: center;"><img src="legend/etab_zone_3_Établissementhorszoneinondable1.png" /></td><td>Établissement hors zone inondable</td></tr><tr><td style="text-align: center;"><img src="legend/etab_zone_3_Établissementenbordureduzonage2.png" /></td><td>Établissement en bordure du zonage</td></tr></table>', layer: layer_etab_zone_3},
-            {label: 'Établissements exposés par quartier<br /><table><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_1établissementexposé0.png" /></td><td>1 établissement exposé</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_2établissementsexposés1.png" /></td><td>2 établissements exposés</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_3établissementsexposés2.png" /></td><td>3 établissements exposés</td></tr></table>', layer: layer_tablissementsexpossparquartier_2},
-            {label: 'ppri_nice<br /><table><tr><td style="text-align: center;"><img src="legend/ppri_nice_1_Zonebleuerisquemodéré0.png" /></td><td>Zone bleue : risque modéré</td></tr><tr><td style="text-align: center;"><img src="legend/ppri_nice_1_Périmètreétudiénonréglementé1.png" /></td><td>Périmètre étudié, non réglementé</td></tr><tr><td style="text-align: center;"><img src="legend/ppri_nice_1_Zonerougerisquefort2.png" /></td><td>Zone rouge : risque fort</td></tr></table>', layer: layer_ppri_nice_1},
-            {label: "Plan IGN", layer: layer_PlanIGN_0},]
+            {label: 'Établissements (écoles, crèches, EHPAD, hôpitaux)<br /><table><tr><td style="text-align: center;"><img src="legend/tablissementscolescrchesEHPADhpitaux_3_Etablissementenzoneinondablebleue0.png" /></td><td>Établissement en zone inondable (bleue)</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementscolescrchesEHPADhpitaux_3_Etablissementhorszoneinondable1.png" /></td><td>Établissement hors zone inondable</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementscolescrchesEHPADhpitaux_3_Etablissementenbordureduzonage2.png" /></td><td>Établissement en bordure du zonage</td></tr></table>', layer: layer_tablissementscolescrchesEHPADhpitaux_3},
+            {label: 'Établissements exposés par quartier<br /><table><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_1etablissementexpose0.png" /></td><td>1 établissement exposé</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_2etablissementsexposes1.png" /></td><td>2 établissements exposés</td></tr><tr><td style="text-align: center;"><img src="legend/tablissementsexpossparquartier_2_3etablissementsexposes2.png" /></td><td>3 établissements exposés</td></tr></table>', layer: layer_tablissementsexpossparquartier_2},
+            {label: 'Zonage inondation (PPRi, État)<br /><table><tr><td style="text-align: center;"><img src="legend/ZonageinondationPPRitat_1_Zonebleuerisquemodere0.png" /></td><td>Zone bleue : risque modéré</td></tr><tr><td style="text-align: center;"><img src="legend/ZonageinondationPPRitat_1_Perimetreetudienonreglemente1.png" /></td><td>Périmètre étudié, non réglementé</td></tr><tr><td style="text-align: center;"><img src="legend/ZonageinondationPPRitat_1_Zonerougerisquefort2.png" /></td><td>Zone rouge : risque fort</td></tr></table>', layer: layer_ZonageinondationPPRitat_1},
+            {label: "Fond : Plan IGN", layer: layer_FondPlanIGN_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
             //selectorBack: false,
